@@ -1,0 +1,5 @@
+{
+  "name": "SmartPlan AI Scheduler",
+  "description": "A modern project management and scheduling tool featuring an interactive Gantt timeline, Kanban board, and AI-powered task breakdown capabilities using Gemini 2.5 Flash.",
+  "requestFramePermissions": []
+}
